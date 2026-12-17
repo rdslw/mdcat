@@ -8,6 +8,11 @@ Use `cargo release` to create a new release.
 
 ## [Unreleased]
 
+## [2.21.0+rs1] – 2026-12-17
+
+Fork release from [rdslw/mdcat](https://github.com/rdslw/mdcat): upstream 2.21.0 with the
+changes below.
+
 ### Added
 - Release binaries for macOS on Apple Silicon (`aarch64-apple-darwin`). They only need
   libraries that are part of macOS, not from Homebrew.
@@ -1202,7 +1207,8 @@ Use `cargo release` to create a new release.
 - Support ordered and unordered lists, with nest.
 - Show links, with references grouped by section.
 
-[Unreleased]: https://github.com/BIRSAx2/mdcat/compare/mdcat-2.21.0...HEAD
+[Unreleased]: https://github.com/rdslw/mdcat/compare/mdcat-2.21.0+rs1...HEAD
+[2.21.0+rs1]: https://github.com/rdslw/mdcat/compare/a99d1102cd8d...mdcat-2.21.0+rs1
 [2.21.0]: https://github.com/BIRSAx2/mdcat/compare/mdcat-2.20.2...mdcat-2.21.0
 [2.20.2]: https://github.com/BIRSAx2/mdcat/compare/mdcat-2.20.1...mdcat-2.20.2
 [2.20.1]: https://github.com/BIRSAx2/mdcat/compare/mdcat-2.20.0...mdcat-2.20.1
